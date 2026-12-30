@@ -1,0 +1,18 @@
+[package]
+name = "moe-scan"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT OR Apache-2.0"
+description = "Zero-dependency static analyzer for mixture-of-experts GGUF models: expert inventory, sampled per-expert weight statistics, and hot/cold structure ranking"
+repository = "https://github.com/SuperInstance/moe-scan"
+readme = "README.md"
+keywords = ["gguf", "moe", "llama", "quantization", "cli"]
+categories = ["command-line-utilities", "science"]
+exclude = ["tests/**"]
+
+[dependencies]
+gguf-mmap = { version = "0.2", default-features = false }
+
+[profile.release]
+opt-level = 2
